@@ -1,0 +1,6 @@
+PO Number,Supplier,Expected Date,Received Date,Qty Ordered,Qty Received
+PO-5001,Northgate Fasteners,2026-12-10,2026-12-10,500,500
+PO-5002,Blue Harbor Plastics,2026-12-11,2026-12-14,300,300
+PO-5003,Kestrel Metals,2026-12-12,2026-12-12,200,150
+PO-5004,Sunrise Packaging,2026-12-15,2026-12-16,400,400
+PO-5005,Atlas Seals,2026-12-16,2026-12-16,120,120

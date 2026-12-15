@@ -1,0 +1,16 @@
+Email 1
+From: training-system@example.com
+Subject: Course completed
+Body: Amara Osei completed "Safe Lifting Basics" on 2026-12-08 with a score of 92%.
+
+---
+Email 2
+From: training-system@example.com
+Subject: Course completed
+Body: Liam Carter finished "Forklift Refresher" on 2026-12-09. Score: 85%.
+
+---
+Email 3
+From: training-system@example.com
+Subject: Course completed
+Body: Sofia Rossi completed "Quality Checks Level 1". The completion date was not recorded and no score was returned.
